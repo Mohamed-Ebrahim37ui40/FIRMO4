@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="application-name" content="Firmo">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Firmo</title>
+<meta name="description" content="Firmo – أدوات زراعية: مساحة البيفوت، تجربة الري، فحص التقاوي، متابعة الإنبات، تجربة الحصاد، فحص البيفوت">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#064e3b">
+<meta name="msapplication-TileColor" content="#064e3b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Firmo">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="polish.css">
+<link rel="stylesheet" href="pro.css">
+<link rel="stylesheet" href="aurora.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="s-cal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="4.5" fill="currentColor" fill-opacity=".16" stroke="none"/><rect x="3" y="4.5" width="18" height="17" rx="4.5"/><path d="M8 2.5v3.6M16 2.5v3.6M3 10.2h18"/><path d="m8.6 16 2.3 2.3 4.6-4.7"/></symbol><symbol id="s-pivot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M12 12V2.5a9.5 9.5 0 0 1 8.2 4.8z" fill="currentColor" fill-opacity=".34" stroke="none"/><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5" stroke-opacity=".55"/><path d="m12 12 8.2-4.7"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/></symbol><symbol id="s-irrig" viewBox="0 0 24 24"><path d="M12 21.8a6.6 6.6 0 0 0 6.6-6.6c0-4.2-4.4-7.6-6.6-12.7-2.2 5.1-6.6 8.5-6.6 12.7a6.6 6.6 0 0 0 6.6 6.6z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M12 21.8a6.6 6.6 0 0 0 6.6-6.6c0-4.2-4.4-7.6-6.6-12.7-2.2 5.1-6.6 8.5-6.6 12.7a6.6 6.6 0 0 0 6.6 6.6z"/><path d="M8.9 15.4a3.2 3.2 0 0 0 2.7 3.1" stroke-opacity=".7"/></symbol><symbol id="s-seed" viewBox="0 0 24 24"><path d="M5.5 7.5h13l-1 14h-11z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M7 2.8h10l1.5 4.7h-13zM5.5 7.5h13l-1 14h-11z"/><path d="M12 11.3c2 0 3.2 1.6 3.2 3.4s-1.3 3.4-3.2 3.4-3.2-1.6-3.2-3.4 1.2-3.4 3.2-3.4z"/><path d="M12 12.6v4" stroke-opacity=".6"/></symbol><symbol id="s-sprout" viewBox="0 0 24 24"><path d="M12 12.2c0-4.2 3-6.7 7.6-6.7 0 4.3-3 6.7-7.6 6.7z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M12 15.2c0-3.3-2.2-5.2-6.2-5.2 0 3.3 2.2 5.2 6.2 5.2z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M12 21.5V11"/><path d="M12 12.2c0-4.2 3-6.7 7.6-6.7 0 4.3-3 6.7-7.6 6.7zM12 15.2c0-3.3-2.2-5.2-6.2-5.2 0 3.3 2.2 5.2 6.2 5.2z"/><path d="M7.5 21.5h9"/></symbol><symbol id="s-density" viewBox="0 0 24 24"><rect x="2.5" y="7.5" width="19" height="9.5" rx="3" fill="currentColor" fill-opacity=".16" stroke="none"/><rect x="2.5" y="7.5" width="19" height="9.5" rx="3"/><path d="M7 7.5v3.6M11 7.5v5M15 7.5v3.6M19 7.5v5"/><path d="M6 20.8h12M9 19l-3 1.8 3 1.8M15 19l3 1.8-3 1.8" stroke-opacity=".7"/></symbol><symbol id="s-harvest" viewBox="0 0 24 24"><path d="M3.5 8.2 12 3.5l8.5 4.7v9.1L12 22l-8.5-4.7z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M3.5 8.2 12 3.5l8.5 4.7v9.1L12 22l-8.5-4.7z"/><path d="m3.5 8.2 8.5 4.8 8.5-4.8M12 13v9"/></symbol><symbol id="s-inspect" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.3" fill="currentColor" fill-opacity=".16" stroke="none"/><circle cx="10.6" cy="10.6" r="7.3"/><path d="m20.8 20.8-5.1-5.1"/><path d="M10.6 7.6v6M7.6 10.6h6" stroke-opacity=".65"/></symbol><symbol id="s-map" viewBox="0 0 24 24"><path d="M9 4 3 6.6v13.4l6-2.6 6 2.6 6-2.6V4l-6 2.6z" fill="currentColor" fill-opacity=".16" stroke="none"/><path d="M9 4 3 6.6v13.4l6-2.6 6 2.6 6-2.6V4l-6 2.6zM9 4v13.4M15 6.6V20"/><circle cx="12" cy="11.4" r="1.5" fill="currentColor"/></symbol><symbol id="s-fert" viewBox="0 0 24 24"><path d="M6.9 15.2h10.2l2 4a1.4 1.4 0 0 1-1.3 2H6.2a1.4 1.4 0 0 1-1.3-2z" fill="currentColor" fill-opacity=".34" stroke="none"/><path d="M9.6 2.5h4.8M10.5 2.5v6.2L5 19.6a1.5 1.5 0 0 0 1.4 2.2h11.2a1.5 1.5 0 0 0 1.4-2.2l-5.5-10.9V2.5"/><path d="M7 15.2h10" stroke-opacity=".7"/></symbol><symbol id="s-install" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol><symbol id="s-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9z"/></symbol><symbol id="s-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol><symbol id="s-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol><symbol id="s-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol><symbol id="s-up" viewBox="0 0 24 24"><path d="M12 21V9M7 14l5-5 5 5M5 3h14"/></symbol><symbol id="s-save" viewBox="0 0 24 24"><path d="M3 7h18v13H3zM3 7l2-4h14l2 4M10 12h4"/></symbol><symbol id="s-order" viewBox="0 0 24 24"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></symbol><symbol id="s-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="s-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol></defs></svg>
+<header>
+<b id="brand" style="cursor:pointer;display:flex;align-items:center;gap:6px" title="About Firmo">
+<img src="img1.png" alt="Firmo">
+<span>Firmo</span>
+</b><span id="tool"></span>
+<button class="ib" id="ibtn" hidden aria-label="Install" title="Install"><svg class="ic"><use href="#s-install"/></svg></button>
+<button class="ib" id="cbtn" aria-label="Cloud" title="Cloud"><svg class="ic"><use href="#s-cloud"/></svg><i class="dot"></i></button>
+<button class="ib" id="tbtn" aria-label="Theme"><svg class="ic sun"><use href="#s-sun"/></svg><svg class="ic moon"><use href="#s-moon"/></svg></button>
+<button class="ib" id="mbtn" aria-label="Menu" title="Menu"><svg class="ic"><use href="#s-more"/></svg></button>
+<span hidden><button id="bbtn" aria-label="Backup">💾</button><button id="lbtn" aria-label="Language">EN</button></span>
+</header>
+<div id="bstrow"></div>
+<div id="views"></div>
+<div id="menu"><div class="sh"><div class="grab"></div><div class="mt" data-fx="m_title"></div>
+<button class="mi d1" id="mi-exp"><span class="ic"><svg class="ic"><use href="#s-up"/></svg></span><span><span data-fx="m_exp"></span><small data-fx="m_exp2"></small></span></button>
+<button class="mi d2" id="mi-imp"><span class="ic"><svg class="ic"><use href="#s-install"/></svg></span><span><span data-fx="m_imp"></span><small data-fx="m_imp2"></small></span></button>
+<button class="mi d3" id="mi-all"><span class="ic"><svg class="ic"><use href="#s-save"/></svg></span><span><span data-fx="m_all"></span><small data-fx="m_all2"></small></span></button>
+<button class="mi d4" id="mi-cloud"><span class="ic"><svg class="ic"><use href="#s-cloud"/></svg></span><span><span data-fx="m_cloud"></span><small data-fx="m_cloud2"></small></span></button>
+<button class="mi d5" id="mi-order"><span class="ic"><svg class="ic"><use href="#s-order"/></svg></span><span><span data-fx="m_order"></span><small data-fx="m_order2"></small></span></button>
+<button class="mi d1" id="mi-mapshare"><span class="ic"><svg class="ic"><use href="#s-map"/></svg></span><span><span data-fx="m_mapshare"></span><small data-fx="m_mapshare2"></small></span></button>
+<button class="mi d3" id="mi-lang"><span class="ic"><svg class="ic"><use href="#s-globe"/></svg></span><span><b></b><small data-fx="m_lang2"></small></span></button>
+<button class="mi d4" id="mi-inst"><span class="ic"><svg class="ic"><use href="#s-install"/></svg></span><span><span data-fx="m_inst"></span><small data-fx="m_inst2"></small></span></button>
+<button class="mi d5" id="mi-about"><span class="ic"><svg class="ic"><use href="#s-info"/></svg></span><span><span data-fx="m_about"></span><small data-fx="m_about2"></small></span></button>
+<button class="hb" id="mi-close" style="width:100%;margin-top:6px" data-fx="m_close"></button>
+</div></div>
+<div id="cloud" class="ov"><div class="bx2">
+<h2 data-fx="c_title"></h2><p data-fx="c_intro"></p>
+<div class="st" id="c-status"></div>
+<label data-fx="c_url"></label><input type="url" id="c-url" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off">
+<label data-fx="c_key"></label><input type="password" id="c-key" autocomplete="off">
+<label class="chk"><input type="checkbox" id="c-auto"><span data-fx="c_auto"></span></label>
+<div class="rw"><button class="hb pr" id="c-push" data-fx="c_push"></button><button class="hb" id="c-pull" data-fx="c_pull"></button></div>
+<div class="rw"><button class="hb" id="c-save" data-fx="c_save"></button><button class="hb" id="c-close" data-fx="c_close"></button></div>
+<div class="st" id="c-msg"></div>
+<details><summary data-fx="c_how"></summary><ol data-fx="c_steps"></ol><pre id="c-gs"></pre><button class="hb" id="c-copy" style="width:100%;margin-top:8px" data-fx="c_copy"></button></details>
+<details style="margin-top:10px"><summary data-fx="c_onedrive"></summary>
+<p data-fx="c_onedrive_help" style="font-size:13px;line-height:1.7;margin:8px 0"></p>
+<button class="hb pr" id="c-onedrive" style="width:100%;margin-top:6px" data-fx="c_onedrive_btn"></button>
+</details>
+</div></div>
+<div id="mapshare" class="ov"><div class="bx2">
+<h2 data-fx="ms_title"></h2>
+<p data-fx="ms_intro" style="margin-bottom:8px"></p>
+<div class="st" id="ms-status"></div>
+
+<div style="margin-top:12px">
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:700;color:var(--g);font-size:14px">
+<span data-fx="ms_copy_label"></span>
+</div>
+<pre id="ms-preview" style="background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px;font-size:11.5px;direction:ltr;text-align:left;max-height:140px;overflow:auto;white-space:pre-wrap;color:var(--ink);margin:0"></pre>
+<div class="rw" style="margin-top:10px;gap:8px">
+<button class="hb pr" id="ms-copy" style="flex:1" data-fx="ms_copy"></button>
+<button class="hb" id="ms-refresh" style="flex:1" data-fx="ms_refresh"></button>
+</div>
+</div>
+
+<div style="margin-top:16px">
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:700;color:var(--g);font-size:14px">
+<span data-fx="ms_paste_label"></span>
+</div>
+<textarea id="ms-ta" rows="5" dir="ltr" placeholder='{"app":"firmo"...}' style="width:100%;font:inherit;font-size:12.5px;padding:12px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical"></textarea>
+<button class="hb pr" id="ms-paste" style="width:100%;margin-top:10px;padding:12px" data-fx="ms_restore_text"></button>
+</div>
+
+<div style="margin-top:14px;display:flex;flex-direction:column;gap:8px">
+<button class="hb" id="ms-sharefile" style="width:100%;padding:12px" data-fx="ms_sharefile"></button>
+<button class="hb" id="ms-importfile" style="width:100%;padding:12px" data-fx="ms_importfile"></button>
+<button class="hb" id="ms-wa" style="width:100%;padding:12px;background:#25D366;color:#fff;border:0" data-fx="ms_wa"></button>
+</div>
+
+<input type="file" id="ms-file" accept=".json,application/json,text/plain,.txt" hidden>
+<p data-fx="ms_hint" style="font-size:12.5px;color:var(--mut);margin-top:12px;line-height:1.6"></p>
+<button class="hb" id="ms-close" style="width:100%;margin-top:12px" data-fx="m_close"></button>
+</div></div>
+<div id="toast" role="status"></div>
+<input type="file" id="tf" accept=".json,application/json" hidden>
+<div id="dlg"><div class="bx">
+<h2 data-t="d_title"></h2>
+<p id="info"></p>
+<p id="inst" data-t="d_ios" hidden></p>
+<div class="row">
+<button class="hb" id="bx" data-t="d_save"></button>
+<button class="hb" id="br" data-t="d_restore"></button>
+<button class="hb" id="obtn" data-t="d_order"></button>
+<input type="file" id="bf" accept=".json,application/json" hidden>
+<button class="hb cl" id="bc" data-t="d_close"></button>
+</div>
+<div id="msg"></div>
+</div></div>
+<div id="ord"><div class="bx">
+<h2 data-t="o_title"></h2><p data-t="o_hint"></p>
+<div id="olist"></div>
+<div style="display:flex;gap:8px;margin-top:12px"><button class="hb" id="oreset" data-t="o_reset" style="flex:1"></button><button class="hb" id="odone" data-t="o_done" style="flex:1"></button></div>
+</div></div>
+<div id="about" class="ov" style="z-index:14">
+<div class="bx2" style="max-width:480px">
+<div style="text-align:center;margin-bottom:14px">
+<img id="about-logo" src="img2.webp" alt="Firmo" style="width:140px;height:auto;border-radius:16px;box-shadow:0 3px 12px rgba(0,0,0,.18)">
+</div>
+<h2 id="about-title" style="text-align:center;color:var(--g);margin:0 0 12px;font-size:18px;font-weight:800"></h2>
+<div id="about-body" style="font-size:13.5px;line-height:1.8;color:var(--ink)"></div>
+<button class="hb pr" id="about-close" style="margin-top:16px;width:100%" data-t="d_close"></button>
+</div></div>
+<nav id="tabs" role="tablist">
+<button data-k="cal" role="tab"><span class="i"><svg class="ic"><use href="#s-cal"/></svg></span><span class="nl" data-t="t_cal"></span></button>
+<button data-k="pivot" role="tab"><span class="i"><svg class="ic"><use href="#s-pivot"/></svg></span><span class="nl" data-t="t_pivot"></span></button>
+<button data-k="irrig" role="tab"><span class="i"><svg class="ic"><use href="#s-irrig"/></svg></span><span class="nl" data-t="t_irrig"></span></button>
+<button data-k="seed" role="tab"><span class="i"><svg class="ic"><use href="#s-seed"/></svg></span><span class="nl" data-t="t_seed"></span></button>
+<button data-k="sprout" role="tab"><span class="i"><svg class="ic"><use href="#s-sprout"/></svg></span><span class="nl" data-t="t_sprout"></span></button>
+<button data-k="density" role="tab"><span class="i"><svg class="ic"><use href="#s-density"/></svg></span><span class="nl" data-t="t_density"></span></button>
+<button data-k="harvest" role="tab"><span class="i"><svg class="ic"><use href="#s-harvest"/></svg></span><span class="nl" data-t="t_harvest"></span></button>
+<button data-k="inspect" role="tab"><span class="i"><svg class="ic"><use href="#s-inspect"/></svg></span><span class="nl" data-t="t_inspect"></span></button>
+<button data-k="map" role="tab"><span class="i"><svg class="ic"><use href="#s-map"/></svg></span><span class="nl" data-t="t_map"></span></button>
+<button data-k="fert" role="tab"><span class="i"><svg class="ic"><use href="#s-fert"/></svg></span><span class="nl" data-t="t_fert"></span></button>
+</nav>
+<footer id="cr"><a href="https://wa.me/qr/QIZ446FGUAGGD1?s=v" target="_blank" rel="noopener noreferrer">Designed by Mohamed Ibrahim (Firmino)</a></footer>
+<script src="apps-init.js"></script>
+<script src="tool-cal.js"></script>
+<script src="tool-pivot.js"></script>
+<script src="tool-irrig.js"></script>
+<script src="tool-seed.js"></script>
+<script src="tool-sprout.js"></script>
+<script src="tool-harvest.js"></script>
+<script src="tool-inspect.js"></script>
+<script src="tool-map.js"></script>
+<script src="tool-fert.js"></script>
+<script src="tool-density.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

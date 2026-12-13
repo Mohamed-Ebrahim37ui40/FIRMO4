@@ -1,0 +1,152 @@
+/* ==========================================================
+   Firmo · Aurora — هوية بصرية جديدة (حقل ذهبي × زمرد عميق)
+   تُحمَّل بعد app.css و polish.css و pro.css
+   ========================================================== */
+:root{
+  --bg:#f6f3ea;--bar:#fffdf8;--ink:#0a2a22;--mut:#5b7168;--line:#e6e1d3;
+  --g:#047857;--g2:#dcf3e8;--dan:#b42318;--gold:#f5b73b;--gold2:#fde7a8;
+  --grad:linear-gradient(135deg,#065f46 0%,#059669 55%,#0d9488 100%);
+  --hero:linear-gradient(135deg,#02261f 0%,#064e3b 55%,#0a7a5a 100%);
+  --shadow:0 14px 30px -14px rgba(4,60,45,.30),0 2px 6px rgba(4,60,45,.05);
+  --glow:0 10px 32px rgba(5,150,105,.18);
+  --rings:repeating-radial-gradient(circle at 8% 140%,rgba(255,255,255,.075) 0 1.5px,transparent 1.5px 18px);
+}
+:root[data-theme="dark"]{
+  --bg:#06100d;--bar:#0c1a16;--ink:#e8f5ef;--mut:#86a89a;--line:#183229;
+  --g:#34d399;--g2:#0f2c23;--dan:#f87171;--gold:#fbbf24;--gold2:#fde68a;
+  --grad:linear-gradient(135deg,#047857 0%,#10b981 55%,#14b8a6 100%);
+  --hero:linear-gradient(135deg,#010d0a 0%,#053b2e 55%,#0a6a50 100%);
+  --shadow:0 14px 30px -14px rgba(0,0,0,.7);
+}
+
+/* ---------- الخلفية والخط ---------- */
+body{
+  background:
+    radial-gradient(720px 380px at 112% -12%,rgba(245,183,59,.17),transparent 60%),
+    radial-gradient(640px 400px at -16% 10%,rgba(16,185,129,.15),transparent 60%),
+    var(--bg);
+  font-family:"Segoe UI","Noto Sans Arabic","Cairo",system-ui,Tahoma,Arial,sans-serif;
+  font-feature-settings:"tnum" 1;
+}
+:root[data-theme="dark"] body{
+  background:
+    radial-gradient(720px 380px at 112% -12%,rgba(251,191,36,.08),transparent 60%),
+    radial-gradient(640px 400px at -16% 10%,rgba(16,185,129,.12),transparent 60%),
+    var(--bg);
+}
+iframe,iframe.on{background:transparent}
+
+/* ---------- الهيدر ---------- */
+header{
+  background:var(--hero);
+  border:0;border-bottom:1px solid rgba(251,191,36,.28);
+  border-radius:0 0 30px 30px;
+  box-shadow:0 18px 36px -16px rgba(2,38,31,.75);
+  position:relative;overflow:hidden;isolation:isolate;z-index:6;
+  padding:calc(10px + env(safe-area-inset-top,0px)) 14px 13px;
+  min-height:62px;gap:8px;
+}
+header::after{
+  display:block!important;content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:var(--rings),radial-gradient(260px 150px at 94% -34%,rgba(251,191,36,.34),transparent 70%);
+}
+header b#brand{font-size:19px;font-weight:800;letter-spacing:.4px;gap:10px!important;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+header b#brand img{
+  width:38px!important;height:38px!important;border-radius:13px!important;padding:0!important;background:none!important;
+  box-shadow:0 0 0 2px rgba(251,191,36,.85),0 6px 14px rgba(0,0,0,.4)!important;object-fit:cover;
+}
+#tool{
+  display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;color:#fff;letter-spacing:.2px;
+  padding:5px 13px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+#tool:empty{display:none}
+#tool::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 9px var(--gold);margin-inline-end:8px}
+.ib{
+  width:42px;min-width:42px;height:42px;border-radius:15px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18);
+}
+.ib:hover{background:rgba(255,255,255,.2)}
+.ib .ic{width:20px;height:20px;stroke-width:1.9}
+#cbtn .dot{border-color:#064e3b}
+
+/* ---------- شريط التنقل العائم ---------- */
+nav{
+  position:relative;z-index:5;
+  margin:8px 10px 2px!important;padding:7px 4px 6px!important;
+  border:1px solid color-mix(in srgb,var(--line) 75%,transparent)!important;border-radius:28px!important;
+  background:color-mix(in srgb,var(--bar) 84%,transparent)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);
+  box-shadow:0 22px 40px -18px rgba(2,38,31,.55),0 1px 0 rgba(255,255,255,.85) inset!important;
+}
+:root[data-theme="dark"] nav{box-shadow:0 22px 40px -18px rgba(0,0,0,.9),0 1px 0 rgba(255,255,255,.06) inset!important}
+nav button{position:relative;color:var(--mut)!important;border-radius:18px!important;transition:color .25s}
+nav button .i{
+  transition:background .3s,color .3s,transform .3s cubic-bezier(.3,1.4,.5,1),box-shadow .3s;
+  border-radius:14px!important;
+}
+nav button .i .ic{stroke-width:1.75}
+nav button.on{color:var(--g)!important}
+nav button.on .i{
+  background:var(--grad)!important;color:#fff!important;transform:translateY(-3px) scale(1.04);
+  box-shadow:0 10px 18px -6px rgba(5,150,105,.7),inset 0 1px 0 rgba(255,255,255,.4);
+}
+nav button.on .i .ic{stroke-width:1.9;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
+nav button.on::before{
+  content:"";position:absolute;top:-6px;inset-inline:0;margin-inline:auto;width:18px;height:3.5px;
+  border-radius:0 0 6px 6px;background:var(--gold);box-shadow:0 2px 10px var(--gold);
+}
+nav button.on .nl{font-weight:800}
+footer#cr{background:transparent!important;color:var(--mut);padding-top:2px}
+footer#cr a{font-weight:600}
+
+/* ---------- شرائح الحالة ---------- */
+#bstrow{border-radius:14px;border:1px solid var(--line);background:var(--bar);box-shadow:var(--shadow)}
+
+/* ---------- القائمة والنوافذ ---------- */
+#menu{background:rgba(2,20,16,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#menu .sh{
+  background:var(--bar);border-radius:32px 32px 0 0;border-top:1px solid rgba(245,183,59,.35);
+  box-shadow:0 -24px 60px -10px rgba(0,0,0,.45);
+}
+.grab{width:46px;height:5px;background:linear-gradient(90deg,var(--gold),var(--g));opacity:.7}
+.mt{font-size:12.5px;font-weight:800;color:var(--g);letter-spacing:.5px;padding-bottom:10px}
+.mi{border-radius:18px;padding:11px 10px}
+.mi:hover,.mi:active{background:var(--g2)}
+.mi .ic{width:44px;height:44px;border-radius:15px;background:var(--g2);color:var(--g);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+.mi .ic .ic{width:22px;height:22px}
+.mi.d1 .ic{background:linear-gradient(135deg,#d1fae5,#a7f3d0);color:#047857}
+.mi.d2 .ic{background:linear-gradient(135deg,#cffafe,#a5f3fc);color:#0e7490}
+.mi.d3 .ic{background:linear-gradient(135deg,#fef3c7,#fde68a);color:#b45309}
+.mi.d4 .ic{background:linear-gradient(135deg,#ede9fe,#ddd6fe);color:#6d28d9}
+.mi.d5 .ic{background:linear-gradient(135deg,#ffe4e6,#fecdd3);color:#be123c}
+:root[data-theme="dark"] .mi .ic{background:#12342a!important;color:var(--g)!important}
+#dlg,#ord{background:rgba(2,20,16,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#dlg .bx,#ord .bx{border-radius:28px;border:1px solid var(--line);border-top:3px solid var(--gold);box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+#dlg h2,#ord h2{font-weight:800}
+.hb{border-radius:16px;background:var(--g2);border:1px solid color-mix(in srgb,var(--g) 22%,transparent);transition:transform .12s,background .2s}
+.hb:hover{background:color-mix(in srgb,var(--g2) 70%,var(--g) 14%)}
+.hb:not(.cl):first-of-type{background:var(--grad);color:#fff;border:0;box-shadow:0 10px 20px -8px rgba(5,150,105,.7)}
+.or button{border-radius:12px}
+#toast{
+  background:linear-gradient(135deg,#02261f,#064e3b);border:1px solid rgba(245,183,59,.5);
+  box-shadow:0 14px 34px rgba(0,0,0,.4),0 0 0 1px rgba(255,255,255,.04) inset;
+}
+
+@media(min-width:720px){
+  nav{margin:12px auto 4px!important;max-width:1080px;width:calc(100% - 32px)}
+  header{border-radius:0 0 34px 34px}
+}
+@media(prefers-reduced-motion:reduce){nav button .i{transition:none}}
+
+/* ---------- ضبط الهيدر على الشاشات الضيقة ---------- */
+@media(max-width:430px){
+  header{gap:6px;padding-inline:10px}
+  header b#brand{font-size:17px;gap:8px!important}
+  header b#brand img{width:34px!important;height:34px!important;border-radius:12px!important}
+  .ib{width:38px;min-width:38px;height:38px;border-radius:13px}
+  .ib .ic{width:19px;height:19px}
+  #tool{font-size:12px;padding:4px 10px;max-width:none;flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  #tool::before{display:inline-block;vertical-align:middle}
+}
